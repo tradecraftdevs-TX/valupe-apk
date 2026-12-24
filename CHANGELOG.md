@@ -1,5 +1,20 @@
 # Changelog — ValuPE (Android)
 
+## v2.0.0 (2026-12-24)
+### Español
+- **Nuevo: Sistema Warren Buffett** (5.ª pestaña). Analiza hasta 10 años de reportes anuales oficiales y da un **Puntaje Buffett de 0 a 100** con semáforo.
+- Calcula el **Valor Intrínseco** y la **Zona Buffett** con margen de seguridad.
+- **Portafolio Buffett:** guarda las acciones que quieres vigilar y usa **Revisar ahora** cuando quieras.
+- **Notificaciones locales gratuitas** cuando una acción vigilada entra en Zona Buffett (puedes activarlas al aceptar el permiso de notificaciones).
+- **Más precisión:** Visa y otras empresas con varias clases de acción ya muestran sus métricas; corrección del EPS de ExxonMobil; Valor en Libros por Acción corregido en UnitedHealth y disponible en Meta; se restan acciones preferentes en bancos y emisoras como JPMorgan y Procter & Gamble.
+
+### English
+- **New: Warren Buffett System** (5th tab). Reviews up to 10 years of official annual reports and gives a **0–100 Buffett Score** with a traffic light.
+- Computes **Intrinsic Value** and the **Buffett Zone** with a margin of safety.
+- **Buffett Portfolio:** save the stocks you want to watch and tap **Check now** anytime.
+- **Free local notifications** when a watched stock enters the Buffett Zone (enable them by allowing notifications).
+- **More accuracy:** Visa and other multi-class companies now show their metrics; ExxonMobil EPS corrected; Book Value per Share fixed for UnitedHealth and now available for Meta; preferred shares subtracted for banks and issuers such as JPMorgan and Procter & Gamble.
+
 ## v1.0.0 (2026-12-24)
 ### Español
 - Lanzamiento inicial de **ValuPE** para Android (bilingüe Español / Inglés con cambio instantáneo).
