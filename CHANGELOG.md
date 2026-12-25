@@ -1,5 +1,18 @@
 # Changelog — ValuPE (Android)
 
+## v3.1.0 (2026-12-25)
+### Español
+- **Nueva identidad visual propia Azul Zafiro + Carbón:** mismo diseño minimalista de v3, con fondo **Carbón** (`#080B12`) y acento **Azul Zafiro** (`#3B82F6`).
+- **Colores semánticos más sobrios:** esmeralda institucional para positivo, **Precio Justo** y **Zona Buffett**; rojo ladrillo para negativo; ámbar para neutral.
+- **Curva de Valuación** con trazo Azul Zafiro y línea punteada de **Precio Justo** en esmeralda.
+- **Modo Claro** con fondo limpio y acento Azul Zafiro; el tema oscuro en Configuración ahora se llama **Carbón Oscuro**.
+
+### English
+- **New original Sapphire Blue + Charcoal identity:** same minimalist v3 layout, with a **Charcoal** background (`#080B12`) and **Sapphire Blue** accent (`#3B82F6`).
+- **More restrained semantic colors:** institutional emerald for positive, **Fair Value** and **Buffett Zone**; brick red for negative; amber for neutral.
+- **Valuation Curve** with a Sapphire Blue stroke and a dashed emerald **Fair Value** line.
+- **Light mode** with a clean background and Sapphire Blue accent; the dark theme in Settings is now called **Charcoal Dark**.
+
 ## v3.0.0 (2026-12-25)
 ### Español
 - **Nueva interfaz OLED minimalista (#000000):** diseño ultra limpio estilo Robinhood / Apple Stocks, números grandes con tipografía tabular, separadores finos y modo **Claro** + **Sistema** en Configuración.
