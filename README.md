@@ -5,7 +5,7 @@
 **ValuPE** is a bilingual (**Spanish / English**) Android stock valuation suite. It fetches only raw market prices and official financial filings to compute **every metric locally on your device**, 100% free.
 
 ## Descarga / Download (Android APK)
-- **Última versión / Latest Release (v2.0.0):** [Descargar ValuPE.apk](https://github.com/tradecraftdevs-TX/valupe-apk/releases/latest/download/ValuPE.apk)
+- **Última versión / Latest Release (v3.0.0):** [Descargar ValuPE.apk](https://github.com/tradecraftdevs-TX/valupe-apk/releases/latest/download/ValuPE.apk)
 - **Todas las versiones / All Releases:** [Releases](https://github.com/tradecraftdevs-TX/valupe-apk/releases)
 
 ## Qué incluye / Features

@@ -1,5 +1,18 @@
 # Changelog — ValuPE (Android)
 
+## v3.0.0 (2026-12-25)
+### Español
+- **Nueva interfaz OLED minimalista (#000000):** diseño ultra limpio estilo Robinhood / Apple Stocks, números grandes con tipografía tabular, separadores finos y modo **Claro** + **Sistema** en Configuración.
+- **Curva de Valuación y Transparencia SEC EDGAR:** curva limpia a todo ancho (`1A–10A`) con línea de **Precio Justo**, píldora de **Margen de Seguridad** y sello interactivo **Datos SEC EDGAR** que muestra cada fórmula paso a paso (sin caja negra).
+- **Sistema Warren Buffett renovado:** arco fino `0–100`, 5 barras minimalistas de pilares (`ROE`, `Moat`, `Owner Earnings`, `Deuda`, `Valuación`) y **lista de seguimiento plana con mini-gráficas (sparklines)**.
+- **Nueva pantalla de Configuración estilo iOS:** idioma (`ES / EN`), tema (`OLED Oscuro / Claro / Sistema`), alertas diarias Buffett, margen de seguridad (`20% / 25% / 30%`) y parámetros por defecto. 100 % gratis, local y sin anuncios.
+
+### English
+- **New Minimalist OLED UI (#000000):** clean Robinhood / Apple Stocks style with large tabular hero numbers, crisp hairlines, plus **Light** and **System** themes in Settings.
+- **Valuation Curve & SEC EDGAR Transparency:** full-width curve (`1Y–10Y`) with **Fair Value** reference line, **Margin of Safety** pill, and interactive **SEC EDGAR Data** badge showing every local formula transparently.
+- **Refined Warren Buffett System:** thin `0–100` score arc, 5 minimalist pillar bars, and a **flat watchlist with mini-sparklines**.
+- **iOS-style Settings screen:** language (`ES / EN`), theme (`OLED Dark / Light / System`), daily Buffett alerts, margin of safety (`20% / 25% / 30%`), and valuation defaults. 100% free, local, and ad-free.
+
 ## v2.0.0 (2026-12-24)
 ### Español
 - **Nuevo: Sistema Warren Buffett** (5.ª pestaña). Analiza hasta 10 años de reportes anuales oficiales y da un **Puntaje Buffett de 0 a 100** con semáforo.
